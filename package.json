@@ -172,7 +172,7 @@
     "concurrently": "^8.2.2",
     "cross-env": "^7.0.3",
     "electron": "^29.1.4",
-    "electron-builder": "^24.13.3",
+    "electron-builder": "^26.8.1",
     "electron-is-dev": "^3.0.1",
     "eslint": "^8.57.1",
     "eslint-flat-config-utils": "^2.0.1",
